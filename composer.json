@@ -2,6 +2,7 @@
     "name": "fed/plugins-perfect-scrollbar",
     "type": "ewma-module",
     "description": "ewma perfectScrollbar plugin",
+    "version": "0.1.0",
     "authors": [
         {
             "name": "fed",
